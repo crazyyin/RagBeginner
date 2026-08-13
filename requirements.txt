@@ -1,6 +1,20 @@
-fastapi
-uvicorn
-pydantic
-python-dotenv
-numpy
-openai
+# Web backend
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.6.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# LLM and embeddings
+openai>=1.40.0
+
+# Vector computation and local storage
+numpy>=1.26.0
+
+# Document parsing
+pypdf>=4.0.0
+
+# Development and testing
+pytest>=8.0.0
+httpx>=0.27.0
